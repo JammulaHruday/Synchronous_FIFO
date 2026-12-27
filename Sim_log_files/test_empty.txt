@@ -1,0 +1,47 @@
+# End time: 19:27:11 on Dec 27,2026, Elapsed time: 0:01:32
+# Errors: 0, Warnings: 2
+# vsim -novopt -suppress 12110 tb "+testname=test_empty" -l test_empty.log 
+# Start time: 19:27:11 on Dec 27,2026
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/jammu/OneDrive/Desktop/GitHub/SYNCHRONOUS FIFO/Sim_log_files/work.tb
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Refreshing C:/Users/jammu/OneDrive/Desktop/GitHub/SYNCHRONOUS FIFO/Sim_log_files/work.sync_fifo
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.sync_fifo
+# ** Warning: (vsim-PLI-3691) Expected a system task, not a system function '$value$plusargs'.
+#    Time: 0 ns  Iteration: 0  Instance: /tb File: ../Testbench/tb.v Line: 27
+# write mem[0]=36
+# write mem[1]=129
+# write mem[2]=9
+# write mem[3]=99
+# write mem[4]=13
+# write mem[5]=141
+# write mem[6]=101
+# write mem[7]=18
+# write mem[8]=1
+# write mem[9]=13
+# write mem[10]=118
+# write mem[11]=61
+# write mem[12]=237
+# write mem[13]=140
+# write mem[14]=249
+# write mem[15]=198
+# read mem[0]=36
+# read mem[1]=129
+# read mem[2]=9
+# read mem[3]=99
+# read mem[4]=13
+# read mem[5]=141
+# read mem[6]=101
+# read mem[7]=18
+# read mem[8]=1
+# read mem[9]=13
+# read mem[10]=118
+# read mem[11]=61
+# read mem[12]=237
+# read mem[13]=140
+# read mem[14]=249
+# read mem[15]=198
+# ** Note: $finish    : ../Testbench/tb.v(56)
+#    Time: 365 ns  Iteration: 1  Instance: /tb
